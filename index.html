@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Magic Ornament — a playable picture book (iPhone, iPad, Android)</title>
+<meta name="description" content="A picture book you can play: fourteen hand-painted spreads by illustrator Katia Oskina, each with a small puzzle woven into the painting. Then draw your own story over any page. No ads, no purchases, no accounts; plays offline.">
+<link rel="canonical" href="https://nikitapetrovapps.com/the-magic-ornament-game/">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="img/favicon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="img/favicon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Magic Ornament — a playable picture book">
+<meta property="og:description" content="Light the stars, follow the thread, bring colour back to fourteen hand-painted spreads by Katia Oskina. Then draw your own story.">
+<meta property="og:url" content="https://nikitapetrovapps.com/the-magic-ornament-game/">
+<meta property="og:site_name" content="The Magic Ornament">
+<meta property="og:image" content="https://nikitapetrovapps.com/the-magic-ornament-game/img/feature_big.jpg">
+<meta property="og:image:width" content="1800">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="The cover of The Magic Ornament: a magic carpet under golden stars">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Magic Ornament — a playable picture book">
+<meta name="twitter:description" content="Fourteen hand-painted spreads, a small puzzle in each, and a gouache brush to draw your own story. No ads, no purchases.">
+<meta name="twitter:image" content="https://nikitapetrovapps.com/the-magic-ornament-game/img/feature_big.jpg">
+<style>
+:root{
+  --bg:#0b1020; --panel:#141b31; --fg:#efe6d2; --muted:#a9b0c4;
+  --accent:#e9c983; --accent-2:#d9a6c8; --border:#27304d; --radius:14px;
+}
+*{box-sizing:border-box}
+body{margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--fg); line-height:1.6}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:880px; margin:0 auto; padding:0 20px}
+.wrap-wide{max-width:1040px; margin:0 auto; padding:0 20px}
+header{padding:64px 0 40px; text-align:center}
+.badge-pill{display:inline-block; font-size:13px; color:var(--accent-2); border:1px solid var(--border); border-radius:999px; padding:5px 14px; margin-bottom:22px}
+h1{font-size:2.1rem; line-height:1.25; margin:0 0 16px; letter-spacing:-.02em}
+.sub{font-size:1.15rem; color:var(--muted); max-width:640px; margin:0 auto 30px}
+.cta-row{display:flex; gap:14px; justify-content:center; flex-wrap:wrap; align-items:center}
+.ghost{display:inline-flex; align-items:center; gap:8px; padding:14px 22px; border:1px solid var(--border); border-radius:12px; color:var(--fg)}
+.ghost:hover{text-decoration:none; border-color:var(--accent)}
+.ghost.accent{border-color:var(--accent); color:var(--accent)}
+.ghost.soon{color:var(--muted); cursor:default}
+.ghost.soon:hover{border-color:var(--border); text-decoration:none}
+section{padding:36px 0; border-top:1px solid var(--border)}
+h2{font-size:1.5rem; margin:0 0 18px; letter-spacing:-.01em}
+.grid{display:grid; grid-template-columns:repeat(2,1fr); gap:16px}
+.card{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); padding:20px}
+.card h3{margin:0 0 6px; font-size:1.05rem}
+.card p{margin:0; color:var(--muted); font-size:.96rem}
+.hero-art{margin:8px 0 0}
+.hero-art picture{display:block}
+.hero-art img{width:100%; height:auto; display:block; border-radius:var(--radius)}
+.section-lede{color:var(--muted); font-size:1.02rem; max-width:640px; margin:0 0 26px}
+.shots{display:grid; grid-template-columns:repeat(2,1fr); gap:18px}
+.shot{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); overflow:hidden}
+.shot picture{display:block}
+.shot img{display:block; width:100%; height:auto}
+.shot figcaption{margin:0; padding:12px 18px 16px; font-size:.95rem; color:var(--muted); text-align:center}
+.credit p{max-width:520px; margin:0 auto 20px; color:var(--muted)}
+.credit strong{color:var(--fg)}
+.faq dt{font-weight:650; margin:18px 0 4px; font-size:15px}
+.faq dd{margin:0; color:var(--muted); font-size:14px}
+footer{padding:40px 0 60px; text-align:center; color:var(--muted); font-size:.9rem; border-top:1px solid var(--border)}
+.priv{display:inline-flex; gap:8px; align-items:center; color:var(--accent-2); font-weight:600; margin-top:14px}
+.credit-line{margin-top:6px}
+@media(max-width:640px){
+  h1{font-size:1.7rem}
+  .grid{grid-template-columns:1fr}
+  .shots{grid-template-columns:1fr}
+}
+/* The book's night: deep blue, gold stars, the rose of the carpet. Kept here
+   (assets/product.css is synced from the studio site). */
+body.project-ornament{ --bg:#0b1020; --panel:#141b31; --fg:#efe6d2; --muted:#a9b0c4; --accent:#e9c983; --accent-2:#d9a6c8; --border:#27304d; }
+.project-ornament h1{font-family:Georgia,"Times New Roman",serif; font-weight:500; letter-spacing:-.01em}
+.project-ornament .ghost.accent{color:#241c10}
+.project-ornament .studio-brand{color:var(--fg)}
+</style>
+  <link rel="stylesheet" href="assets/studio.css?v=2">
+  <link rel="stylesheet" href="assets/product.css?v=2">
+  <script src="assets/studio.js?v=2" defer></script>
+</head>
+<body class="project-page project-ornament" id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="studio-bar"><div class="studio-bar-inner">
+  <a class="studio-brand" href="/" data-local="nikkittap.github.io/index.html" aria-label="Nikita Petrov Apps home">Nikita Petrov Apps</a>
+  <nav class="studio-nav" aria-label="Studio navigation"><a href="/#projects" data-local="nikkittap.github.io/index.html#projects">All projects</a><a class="studio-youtube" href="https://www.youtube.com/@NikitaPetrovApps">YouTube</a></nav>
+</div></div>
+
+<header class="product-hero">
+  <div class="wrap">
+    <p class="product-identity"><img src="img/favicon-180.png" width="32" height="32" alt="">iPhone, iPad &amp; Android · Picture-book puzzle game</p>
+    <span class="badge-pill">No ads · No purchases · No accounts · Plays offline</span>
+    <h1>The Magic Ornament</h1>
+    <p class="sub">A picture book you can play. Fourteen hand-painted spreads by illustrator Katia Oskina tell a quiet bedtime story: a child and a cat, a dive into a dream, a flight on a magic carpet, a maze of high walls and the way home by morning. Every spread hides a small puzzle woven into the painting.</p>
+
+    <div class="cta-row" style="margin-top:30px">
+      <span class="ghost soon" aria-disabled="true">App Store — coming soon</span>
+      <span class="ghost soon" aria-disabled="true">Google Play — coming soon</span>
+      <a class="ghost" href="privacy/">Privacy policy</a>
+      <a class="ghost" href="#support">Support</a>
+    </div>
+    <div><span class="priv">The game collects nothing: no analytics, no tracking, no network</span></div>
+  </div>
+<div class="wrap">
+    <div class="hero-art wrap-wide" style="padding:0">
+      <picture>
+        <source srcset="img/feature_big.webp" type="image/webp">
+        <img src="img/feature_big.jpg" width="1800" height="900"
+             alt="The cover of The Magic Ornament: a magic carpet flying under golden stars">
+      </picture>
+    </div>
+</div>
+</header>
+
+<main id="main">
+
+  <div class="wrap">
+    <section>
+      <h2>How it plays</h2>
+      <p>Each spread opens as a pencil sketch. A small task is hidden in the picture: light the stars of a constellation, follow the thread after the cat, paint the pool and the golden leaves back to life, turn the rings of a carpet's medallion until the pattern meets, lead the carpet through a maze of walls. When the task is done, the sketch fills with the colours of the original painting and the story moves on.</p>
+      <p>There are no timers, scores or ways to lose. A gentle hint shows where to begin, and any chapter already reached can be played again from the contents.</p>
+    </section>
+  </div>
+
+  <section>
+    <div class="wrap-wide">
+      <h2>Screenshots</h2>
+      <p class="section-lede">Real screens of the game on iPad.</p>
+      <div class="shots">
+        <figure class="shot">
+          <picture><source srcset="img/shot_01_cover.webp" type="image/webp">
+          <img src="img/shot_01_cover.jpg" width="1400" height="1050" loading="lazy" alt="The cover with a constellation of golden stars to light"></picture>
+          <figcaption>The cover: Play the story or read the book</figcaption>
+        </figure>
+        <figure class="shot">
+          <picture><source srcset="img/shot_02_stars.webp" type="image/webp">
+          <img src="img/shot_02_stars.jpg" width="1400" height="1050" loading="lazy" alt="Evening in the bedroom, drawn in pencil"></picture>
+          <figcaption>Evening in the bedroom, still a pencil sketch</figcaption>
+        </figure>
+        <figure class="shot">
+          <picture><source srcset="img/shot_03_colour.webp" type="image/webp">
+          <img src="img/shot_03_colour.jpg" width="1400" height="1050" loading="lazy" alt="The bedroom spread filling with the colours of the painting"></picture>
+          <figcaption>A solved spread fills with colour</figcaption>
+        </figure>
+        <figure class="shot">
+          <picture><source srcset="img/shot_04_carpet.webp" type="image/webp">
+          <img src="img/shot_04_carpet.jpg" width="1400" height="1050" loading="lazy" alt="First flight: magic carpets among the stars"></picture>
+          <figcaption>First flight on the magic carpet</figcaption>
+        </figure>
+        <figure class="shot">
+          <picture><source srcset="img/shot_05_river.webp" type="image/webp">
+          <img src="img/shot_05_river.jpg" width="1400" height="1050" loading="lazy" alt="River of dreams: a thread of gold joining the stars over a river"></picture>
+          <figcaption>River of dreams: join the stars without crossing the thread</figcaption>
+        </figure>
+        <figure class="shot">
+          <picture><source srcset="img/shot_06_maze.webp" type="image/webp">
+          <img src="img/shot_06_maze.jpg" width="1400" height="1050" loading="lazy" alt="High walls: a glowing path through a maze"></picture>
+          <figcaption>High walls: follow the way through the maze</figcaption>
+        </figure>
+        <figure class="shot">
+          <picture><source srcset="img/shot_07_book.webp" type="image/webp">
+          <img src="img/shot_07_book.jpg" width="1400" height="1050" loading="lazy" alt="Reading the book: a page turning like paper"></picture>
+          <figcaption>Read the book: turn the pages, zoom into the brushwork</figcaption>
+        </figure>
+        <figure class="shot">
+          <picture><source srcset="img/shot_08_home.webp" type="image/webp">
+          <img src="img/shot_08_home.jpg" width="1400" height="1050" loading="lazy" alt="Home again: morning in the bedroom"></picture>
+          <figcaption>Home again by morning</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section>
+      <h2>Features</h2>
+      <div class="grid">
+        <div class="card"><h3>Fourteen painted chapters</h3><p>Each chapter is a full spread of the book with its own small task: stars, threads, colours to bring back, rings to turn, paths to follow.</p></div>
+        <div class="card"><h3>Read the book</h3><p>Leaf through all sixteen pages without tasks, as a picture book. Pinch or double-tap to zoom in and see every brushstroke.</p></div>
+        <div class="card"><h3>Draw your story</h3><p>Paint over any spread with a gouache brush and colours taken from the picture itself. Undo with two fingers, redo with three.</p></div>
+        <div class="card"><h3>A gallery of your pictures</h3><p>Every drawing is kept on the device. Start a clean sheet, paint a new version, or share a picture to Photos.</p></div>
+        <div class="card"><h3>Calm by design</h3><p>No timers, no score, no way to lose. <em>Reduce motion</em> and separate switches for sound and music are in the settings.</p></div>
+        <div class="card"><h3>21 languages, fully offline</h3><p>No ads, no in-app purchases, no account. The game never goes online; everything it remembers stays on the device.</p></div>
+      </div>
+    </section>
+
+    <section class="credit">
+      <h2>Illustrations &amp; development</h2>
+      <p>The paintings of The Magic Ornament are by illustrator <strong><a href="https://katiaoskina.com/?utm_source=themagicornament&amp;utm_medium=website&amp;utm_campaign=credits&amp;utm_content=team" target="_blank" rel="noopener noreferrer">Katia Oskina</a></strong>.<br>
+      Game design and development by <strong>Nikita Petrov</strong>. Made with the <a href="https://godotengine.org/" target="_blank" rel="noopener noreferrer">Godot Engine</a>.</p>
+      <div class="cta-row">
+        <a class="ghost" href="https://katiaoskina.com/?utm_source=themagicornament&amp;utm_medium=website&amp;utm_campaign=credits&amp;utm_content=portfolio_button" target="_blank" rel="noopener noreferrer">See Katia's illustration portfolio ↗</a>
+      </div>
+    </section>
+
+    <section id="support">
+      <h2>Support</h2>
+      <dl class="faq">
+        <dt>Where are my drawings?</dt>
+        <dd>In the gallery of “Draw your story” (the button with four squares). They are saved on the device as you paint. Deleting the app deletes them too.</dd>
+        <dt>How do I save a drawing to Photos?</dt>
+        <dd>Tap the share button while drawing. On iPhone and iPad choose <em>Save Image</em> (iOS asks once to allow adding to Photos); on Android the picture goes to the Pictures folder.</dd>
+        <dt>How do I change the language, sound or music?</dt>
+        <dd>Open the settings: the gear button on the cover, in the book and while drawing, or <em>Settings</em> in the menu during a chapter. Sound and music have separate switches; <em>Reduce motion</em> calms the animations.</dd>
+        <dt>A task is stuck. What can I do?</dt>
+        <dd>Tap <strong>?</strong> for a hint, or open the chapter menu to start the chapter again or skip it. A skipped chapter can be played later from the contents.</dd>
+        <dt>Something else?</dt>
+        <dd>Write to <a href="mailto:nikitapetrovapps@gmail.com?subject=The%20Magic%20Ornament">nikitapetrovapps@gmail.com</a> with your device model and what happened.</dd>
+      </dl>
+    </section>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>The Magic Ornament · <a href="privacy/">Privacy</a> · <a href="mailto:nikitapetrovapps@gmail.com">nikitapetrovapps@gmail.com</a></p>
+    <p class="credit-line">Illustrations — <a href="https://katiaoskina.com/?utm_source=themagicornament&amp;utm_medium=website&amp;utm_campaign=credits&amp;utm_content=footer" target="_blank" rel="noopener noreferrer">Katia Oskina</a></p>
+    <p>© 2026 Nikita Petrov Apps · not affiliated with Apple or Google.</p>
+  </div>
+  <p class="studio-footer-link"><a href="/" data-local="nikkittap.github.io/index.html">Nikita Petrov Apps</a></p>
+</footer>
+
+</body>
+</html>
