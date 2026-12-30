@@ -26,9 +26,12 @@ as on the Same Same! site; the game's own links use `utm_medium=app`.
 ## Images
 
 `img/` is made from the game repository: the favicons from `icon.png`, the
-hero from the cover spread (`assets/book/cover.jpg`), the screenshots from the
-iPad App Store frames (`build/appstore/screenshots/en-US/ipad_*.png`, made by
-`scripts/store_shots.gd`), each as WebP with a JPEG fallback.
+hero (`cover_big`) from the cover spread (`assets/book/cover.jpg`), the posters
+from the Google Play frames
+(`fastlane/metadata/android/en-US/images/tenInchScreenshots`, made by
+`tools/android/play.py frame`), each as WebP with a JPEG fallback. Only four
+posters are shown, so that the page does not give the whole book away. When a
+favicon changes, bump its `?v=` in both pages.
 
 ## Shared website styles
 
